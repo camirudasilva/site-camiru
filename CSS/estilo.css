@@ -12,6 +12,7 @@
 }
 html{
     font-size: 62.5%;
+    scroll-padding-top: 82px;
 }
 body{
     width: 100%;
@@ -162,13 +163,13 @@ span{
         content: " Diva";
     }
     21%, 40%{
-        content: " Artista";
+        content: " Absoluta";
     }
     41%, 60%{
-        content: " Corinthiana";
+        content: " Camiru";
     }
     61%, 80%{
-        content: " MasterChef";
+        content: " Corinthians";
     }
     81%, 100%{
         content: " Deliciosa";
@@ -252,6 +253,21 @@ nav a.active{
     #menu-toggle:checked ~ nav{
         display: block;
 }
+
+    }
+
+
+.blocos h3{
+    font-size: 3rem;
+    margin-bottom: 2rem;
+    border-left: 5px solid rgb(167, 36, 36);
+    padding-left: 1.5rem;
+    color: rgb(167, 36, 36);
+}
+.blocos p{
+    font-size: 1.8rem;
+    line-height: 1.7;
+    color: rgb(255, 255, 255);
 }
 
 
